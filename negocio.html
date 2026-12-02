@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es" class="sub">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El negocio · Kuelga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="kuelga.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6F7FA"/><stop offset=".35" stop-color="#A3A8B5"/><stop offset=".6" stop-color="#ECEEF2"/><stop offset="1" stop-color="#6E7382"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".42" stop-color="#fff" stop-opacity=".08"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E88"/><stop offset="1" stop-color="#FF6A13"/></linearGradient>
+    <symbol id="logo-mark" viewBox="2 2 76 76">
+      <g transform="rotate(-10 40 42)">
+        <rect x="14" y="16" width="50" height="52" rx="15" fill="url(#kg)" stroke="#1E0A3C" stroke-width="2.5"/>
+        <rect x="19" y="20.5" width="40" height="10" rx="5" fill="#fff" opacity=".22"/>
+        <circle cx="27" cy="28" r="4.2" fill="#1E0A3C" opacity=".4"/>
+        <path transform="translate(30.5 34) scale(1.18)" d="M0 0H6V9.5L13.5 0H21L11.2 11.6L21.5 24H14L6 14.6V24H0Z" fill="#fff"/>
+        <circle cx="19" cy="20" r="11.3" fill="none" stroke="url(#metal)" stroke-width="4.5"/>
+      </g>
+      <path d="M68 3 L70.2 10.3 L77.5 12.5 L70.2 14.7 L68 22 L65.8 14.7 L58.5 12.5 L65.8 10.3Z" fill="#FFD400" stroke="#1E0A3C" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z" fill="currentColor"/></symbol>
+    <symbol id="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  </defs>
+</svg>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Kuelga, inicio">
+      <svg class="icon" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="wordmark"><b>kuelga</b><small>Llaveros · Jaén</small></span>
+    </a>
+    <ol class="chapters" aria-label="Capítulos del pitch">
+      <li><a href="index.html"><span>01</span>Inicio</a></li>
+      <li><a href="oportunidad.html"><span>02</span>La oportunidad</a></li>
+      <li><a href="producto.html"><span>03</span>El producto</a></li>
+      <li><a href="negocio.html" aria-current="page"><span>04</span>El negocio</a></li>
+      <li><a href="equipo.html"><span>05</span>El equipo</a></li>
+      <li><a href="pedido.html"><span>06</span>Tu pedido</a></li>
+    </ol>
+    <div class="hdr-actions">
+      <a class="pillbtn wa" href="https://wa.me/xstalinsalazar" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a @xstalinsalazar"><svg aria-hidden="true"><use href="#wa-ico"/></svg><span>WhatsApp</span></a>
+      <a class="pillbtn" id="cartBtn" href="pedido.html">Pedido <span class="count" data-cart-count>0</span></a>
+      <button class="pillbtn menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span class="t">Capítulos</span></button>
+    </div>
+  </div>
+  <nav class="menu" id="menu" hidden aria-label="Capítulos del pitch">
+    <div class="wrap"><ol>
+        <li><a href="index.html"><span>01</span>Inicio</a></li>
+        <li><a href="oportunidad.html"><span>02</span>La oportunidad</a></li>
+        <li><a href="producto.html"><span>03</span>El producto</a></li>
+        <li><a href="negocio.html" aria-current="page"><span>04</span>El negocio</a></li>
+        <li><a href="equipo.html"><span>05</span>El equipo</a></li>
+        <li><a href="pedido.html"><span>06</span>Tu pedido</a></li>
+    </ol></div>
+  </nav>
+  <div class="progress" role="progressbar" aria-label="Avance del pitch" aria-valuemin="1" aria-valuemax="6" aria-valuenow="4"><i style="--p:66.67%"></i></div>
+</header>
+<main>
+<section class="chapter dots blue">
+  <span class="num" aria-hidden="true">04</span>
+  <div class="wrap">
+    <span class="sticker">Capítulo 04 de 06 · El negocio</span>
+    <h1>Así funciona Kuelga</h1>
+    <p class="lede">A quién le vendemos, cuánto cuesta cada modelo y cómo llega a tus manos.</p>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 180 80, 360 0, 540 30 S 900 80, 1080 36 S 1320 10, 1440 44 V80 H0Z" fill="#FFF6FB"/></svg>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="sticker">Clientes</span>
+      <h2 class="h2">¿A quién le <span class="hl" style="--hl:var(--pink)">vendemos</span>?</h2>
+    </div></div>
+    <div class="cards c4">
+      <div class="card fill tilt-l" style="--k:var(--pink)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0v11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1Z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/><path d="M9 14h6"/></svg></span><h3>Estudiantes</h3><p>Chicos y chicas de secundaria que quieren algo propio en su mochila.</p></div>
+      <div class="card fill tilt-r" style="--k:var(--violet)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg></span><h3>Salones y promos</h3><p>Pedidos grupales con el grado, la sección o el año de la promoción.</p></div>
+      <div class="card fill tilt-l" style="--k:var(--orange)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 19.5 10C19.5 15.4 12 20 12 20Z"/></svg></span><h3>Amigos y parejas</h3><p>Regalos con nombre y llaveros dobles para compartir.</p></div>
+      <div class="card fill tilt-r" style="--k:var(--teal)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="6.5" ry="9" transform="rotate(28 12 12)"/><path d="M8.5 5.5c4 3-1 8.5 7 13"/></svg></span><h3>Quienes aman Jaén</h3><p>Un recuerdo de la ciudad para llevar o para regalar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="sticker" style="background:var(--orange); color:#fff">Precios</span>
+      <h2 class="h2">Precio de <span class="hl">estudiante</span></h2>
+      <p>Todos nuestros modelos, del más barato al más caro.</p>
+    </div></div>
+    <div class="tablewrap">
+      <table class="prices">
+        <thead><tr><th scope="col">Modelo</th><th scope="col">Categoría</th><th scope="col">Precio</th></tr></thead>
+        <tbody>
+          <tr><td><span class="m"><img src="img/promo.webp" alt="" width="40" height="40">Promo 2027</span></td><td><span class="cat" style="--k:var(--yellow); --kf:var(--plum)">Colegio</span></td><td><span class="money">S/ 7.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/inicial.webp" alt="" width="40" height="40">Inicial brillante</span></td><td><span class="cat" style="--k:var(--pink); --kf:#fff">Personalizados</span></td><td><span class="money">S/ 8.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/jaen.webp" alt="" width="40" height="40">Jaén de Bracamoros</span></td><td><span class="cat" style="--k:var(--orange); --kf:#fff">Edición Jaén</span></td><td><span class="money">S/ 8.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/nombre.webp" alt="" width="40" height="40">Tu nombre</span></td><td><span class="cat" style="--k:var(--pink); --kf:#fff">Personalizados</span></td><td><span class="money">S/ 8.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/grano.webp" alt="" width="40" height="40">Grano de Jaén</span></td><td><span class="cat" style="--k:var(--orange); --kf:#fff">Edición Jaén</span></td><td><span class="money">S/ 9.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/estrella.webp" alt="" width="40" height="40">Estrella con borla</span></td><td><span class="cat" style="--k:var(--violet); --kf:#fff">Para regalar</span></td><td><span class="money">S/ 10.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/salon.webp" alt="" width="40" height="40">Tu salón</span></td><td><span class="cat" style="--k:var(--yellow); --kf:var(--plum)">Colegio</span></td><td><span class="money">S/ 10.00</span></td></tr>
+          <tr><td><span class="m"><img src="img/corazones.webp" alt="" width="40" height="40">Corazón compartido</span></td><td><span class="cat" style="--k:var(--violet); --kf:#fff">Para regalar</span></td><td><span class="money">S/ 14.00</span> <small>el par</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">¿Pedido para todo tu salón o tu promoción? Escríbenos con la cantidad y te pasamos un precio especial.</p>
+  </div>
+</section>
+
+<section class="section blueband dots">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="sticker">Cómo se pide</span>
+      <h2 class="h2">Cuatro pasos y <span class="hl">listo</span></h2>
+    </div></div>
+    <ol class="steps">
+      <li class="step" style="--k:var(--yellow)"><h3>Elige tu llavero</h3><p>Escoge un modelo del catálogo o cuéntanos tu idea: nombre, forma y color.</p></li>
+      <li class="step" style="--k:var(--pink); --kf:#fff"><h3>Arma tu pedido</h3><p>Todo lo que añades queda en «Tu pedido», con el total ya calculado.</p></li>
+      <li class="step" style="--k:var(--wa)"><h3>Mándalo por WhatsApp</h3><p>Copia tu pedido y envíalo a <b>@xstalinsalazar</b>. Te confirmamos el diseño y la fecha.</p></li>
+      <li class="step" style="--k:var(--violet); --kf:#fff"><h3>Recíbelo en Jaén</h3><p>Coordinamos la entrega dentro de la ciudad y pagas al recibirlo.</p></li>
+    </ol>
+    <div class="pay">Formas de pago: <span class="pill">Yape</span><span class="pill">Plin</span><span class="pill">Efectivo</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="sticker" style="background:var(--violet); color:#fff">Lo que viene</span>
+      <h2 class="h2">Nuestras <span class="hl" style="--hl:var(--teal)">metas</span></h2>
+    </div></div>
+    <div class="cards c3">
+      <div class="card tilt-l" style="--k:var(--yellow)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></svg></span><h3>Más modelos</h3><p>Sumar formas y colores nuevos según lo que más nos piden.</p></div>
+      <div class="card tilt-r" style="--k:var(--pink)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg></span><h3>Llegar a más salones</h3><p>Hacer pedidos completos para salones y promociones de Jaén.</p></div>
+      <div class="card tilt-l" style="--k:var(--teal)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1E0A3C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Ferias escolares</h3><p>Llevar Kuelga a ferias y actividades del colegio para que la gente lo vea en persona.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="wrap pager">
+  <a class="pg prev" href="producto.html"><small>← Anterior · 03</small><b>El producto</b></a>
+  <a class="pg next" href="equipo.html"><small>Siguiente · 05 →</small><b>El equipo</b></a>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="foot-logo" href="index.html" aria-label="Kuelga, inicio">
+        <svg class="icon" viewBox="2 2 76 76" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <b>kuelga</b>
+      </a>
+      <ul class="foot-nav">
+        <li><a href="index.html"><span>01</span>Inicio</a></li>
+        <li><a href="oportunidad.html"><span>02</span>La oportunidad</a></li>
+        <li><a href="producto.html"><span>03</span>El producto</a></li>
+        <li><a href="negocio.html"><span>04</span>El negocio</a></li>
+        <li><a href="equipo.html"><span>05</span>El equipo</a></li>
+        <li><a href="pedido.html"><span>06</span>Tu pedido</a></li>
+      </ul>
+    </div>
+    <div class="foot-row">
+      <p><strong>Llaveros hechos a mano en Jaén, Cajamarca.</strong><br>Un emprendimiento de Junior Diaz y Jampier Banda, 4to de secundaria.</p>
+      <p>WhatsApp: <span class="at">@xstalinsalazar</span><br>© 2026 Kuelga</p>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="kuelga.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es" class="sub">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuelga Llaveros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="kuelga.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6F7FA"/><stop offset=".35" stop-color="#A3A8B5"/><stop offset=".6" stop-color="#ECEEF2"/><stop offset="1" stop-color="#6E7382"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".42" stop-color="#fff" stop-opacity=".08"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E88"/><stop offset="1" stop-color="#FF6A13"/></linearGradient>
+    <symbol id="logo-mark" viewBox="2 2 76 76">
+      <g transform="rotate(-10 40 42)">
+        <rect x="14" y="16" width="50" height="52" rx="15" fill="url(#kg)" stroke="#1E0A3C" stroke-width="2.5"/>
+        <rect x="19" y="20.5" width="40" height="10" rx="5" fill="#fff" opacity=".22"/>
+        <circle cx="27" cy="28" r="4.2" fill="#1E0A3C" opacity=".4"/>
+        <path transform="translate(30.5 34) scale(1.18)" d="M0 0H6V9.5L13.5 0H21L11.2 11.6L21.5 24H14L6 14.6V24H0Z" fill="#fff"/>
+        <circle cx="19" cy="20" r="11.3" fill="none" stroke="url(#metal)" stroke-width="4.5"/>
+      </g>
+      <path d="M68 3 L70.2 10.3 L77.5 12.5 L70.2 14.7 L68 22 L65.8 14.7 L58.5 12.5 L65.8 10.3Z" fill="#FFD400" stroke="#1E0A3C" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z" fill="currentColor"/></symbol>
+    <symbol id="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  </defs>
+</svg>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Kuelga, inicio">
+      <svg class="icon" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="wordmark"><b>kuelga</b><small>Llaveros · Jaén</small></span>
+    </a>
+    <ol class="chapters" aria-label="Capítulos del pitch">
+      <li><a href="index.html" aria-current="page"><span>01</span>Inicio</a></li>
+      <li><a href="oportunidad.html"><span>02</span>La oportunidad</a></li>
+      <li><a href="producto.html"><span>03</span>El producto</a></li>
+      <li><a href="negocio.html"><span>04</span>El negocio</a></li>
+      <li><a href="equipo.html"><span>05</span>El equipo</a></li>
+      <li><a href="pedido.html"><span>06</span>Tu pedido</a></li>
+    </ol>
+    <div class="hdr-actions">
+      <a class="pillbtn wa" href="https://wa.me/xstalinsalazar" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a @xstalinsalazar"><svg aria-hidden="true"><use href="#wa-ico"/></svg><span>WhatsApp</span></a>
+      <a class="pillbtn" id="cartBtn" href="pedido.html">Pedido <span class="count" data-cart-count>0</span></a>
+      <button class="pillbtn menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span class="t">Capítulos</span></button>
+    </div>
+  </div>
+  <nav class="menu" id="menu" hidden aria-label="Capítulos del pitch">
+    <div class="wrap"><ol>
+        <li><a href="index.html" aria-current="page"><span>01</span>Inicio</a></li>
+        <li><a href="oportunidad.html"><span>02</span>La oportunidad</a></li>
+        <li><a href="producto.html"><span>03</span>El producto</a></li>
+        <li><a href="negocio.html"><span>04</span>El negocio</a></li>
+        <li><a href="equipo.html"><span>05</span>El equipo</a></li>
+        <li><a href="pedido.html"><span>06</span>Tu pedido</a></li>
+    </ol></div>
+  </nav>
+  <div class="progress" role="progressbar" aria-label="Avance del pitch" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1"><i style="--p:16.67%"></i></div>
+</header>
+<main>
+<section class="hero dots">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="sticker">✦ Hecho a mano en Jaén</span>
+      <h1>Llaveros que dicen <em>quién eres<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 40 4, 70 18, 105 9 S 170 5, 197 12" fill="none" stroke="#FFD400" stroke-width="5" stroke-linecap="round"/></svg></em></h1>
+      <p class="lede">Somos <strong>Junior Diaz</strong> y <strong>Jampier Banda</strong>, de 4to de secundaria. Este es el pitch de Kuelga, nuestro emprendimiento de llaveros hechos a mano en Jaén.</p>
+      <div class="ctas">
+        <a class="btn yellow" href="oportunidad.html">Ver el pitch <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M10.5 4.5 16 10l-5.5 5.5"/></svg></a>
+        <a class="btn" href="producto.html">Ver catálogo</a>
+      </div>
+    </div>
+    <div class="rack" id="rack" role="group" aria-label="Llaveros de muestra colgados en un tablero">
+      <span class="tap">¡Tócalos!</span>
+    </div>
+  </div>
+  <svg class="spark" style="left:4%; top:12%; --z:22px" aria-hidden="true"><use href="#spark"/></svg>
+  <svg class="spark" style="left:46%; top:8%; --z:30px; --c:#fff; --t:3.2s; --td:-1s" aria-hidden="true"><use href="#spark"/></svg>
+  <svg class="spark" style="right:3%; top:58%; --z:24px; --td:-.6s" aria-hidden="true"><use href="#spark"/></svg>
+  <svg class="spark" style="left:40%; bottom:22%; --z:18px; --c:#fff; --t:2.2s" aria-hidden="true"><use href="#spark"/></svg>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 180 80, 360 0, 540 30 S 900 80, 1080 36 S 1320 10, 1440 44 V80 H0Z" fill="#FFF6FB"/></svg>
+</section>
+
+<div class="ribbons" aria-hidden="true">
+  <div class="ribbon r2"><div class="track" id="track2"></div></div>
+  <div class="ribbon r1"><div class="track" id="track1"></div></div>
+</div>
+
+<section class="section tight">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="sticker" style="background:var(--teal); color:#fff">Resumen</span>
+      <h2 class="h2">Kuelga en <span class="hl">30 segundos</span></h2>
+    </div></div>
+    <div class="cards c4">
+      <div class="card fill tilt-l" style="--k:var(--pink)"><span class="lbl">Qué vendemos</span><h3>Llaveros personalizados</h3><p>Hechos a mano, con tu nombre, tu inicial o un diseño de Jaén.</p></div>
+      <div class="card fill tilt-r" style="--k:var(--violet)"><span class="lbl">Para quién</span><h3>Estudiantes y regalos</h3><p>Para tu mochila, tu salón, tu promo o para regalarle a alguien.</p></div>
+      <div class="card fill tilt-l" style="--k:var(--teal)"><span class="lbl">Dónde</span><h3>Jaén, Cajamarca</h3><p>Pedidos por WhatsApp y entrega dentro de la ciudad.</p></div>
+      <div class="card fill tilt-r" style="--k:var(--yellow); --kf:var(--plum)"><span class="lbl">Cuánto</span><p class="big">Desde S/ 7</p><p>Ocho modelos, entre S/ 7 y S/ 14.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="sticker" style="background:var(--orange); color:#fff">Índice</span>
+      <h2 class="h2">El pitch en <span class="hl" style="--hl:var(--pink)">6 capítulos</span></h2>
+      <p>Recórrelo en orden con los botones de abajo, o salta al capítulo que quieras.</p>
+    </div></div>
+    <ol class="toc">
+        <li><a href="index.html" style="--k:var(--pink)"><span class="n">01</span><b>Inicio</b><p>Quiénes somos y qué hacemos.</p></a></li>
+        <li><a href="oportunidad.html" style="--k:var(--orange)"><span class="n">02</span><b>La oportunidad</b><p>Lo que notamos en el colegio y en Jaén.</p></a></li>
+        <li><a href="producto.html" style="--k:var(--violet)"><span class="n">03</span><b>El producto</b><p>Ocho llaveros con foto y precio.</p></a></li>
+        <li><a href="negocio.html" style="--k:var(--blue)"><span class="n">04</span><b>El negocio</b><p>Clientes, precios y cómo se pide.</p></a></li>
+        <li><a href="equipo.html" style="--k:var(--teal)"><span class="n">05</span><b>El equipo</b><p>Junior, Jampier y su taller.</p></a></li>
+        <li><a href="pedido.html" style="--k:var(--pink)"><span class="n">06</span><b>Tu pedido</b><p>Arma tu lista y envíala por WhatsApp.</p></a></li>
+    </ol>
+  </div>
+</section>
+</main>
+<div class="wrap pager">
+  <a class="pg next" href="oportunidad.html"><small>Siguiente · 02 →</small><b>La oportunidad</b></a>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="foot-logo" href="index.html" aria-label="Kuelga, inicio">
+        <svg class="icon" viewBox="2 2 76 76" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <b>kuelga</b>
+      </a>
+      <ul class="foot-nav">
+        <li><a href="index.html"><span>01</span>Inicio</a></li>
+        <li><a href="oportunidad.html"><span>02</span>La oportunidad</a></li>
+        <li><a href="producto.html"><span>03</span>El producto</a></li>
+        <li><a href="negocio.html"><span>04</span>El negocio</a></li>
+        <li><a href="equipo.html"><span>05</span>El equipo</a></li>
+        <li><a href="pedido.html"><span>06</span>Tu pedido</a></li>
+      </ul>
+    </div>
+    <div class="foot-row">
+      <p><strong>Llaveros hechos a mano en Jaén, Cajamarca.</strong><br>Un emprendimiento de Junior Diaz y Jampier Banda, 4to de secundaria.</p>
+      <p>WhatsApp: <span class="at">@xstalinsalazar</span><br>© 2026 Kuelga</p>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="kuelga.js"></script>
+</body>
+</html>
