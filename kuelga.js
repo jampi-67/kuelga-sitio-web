@@ -1,6 +1,6 @@
 /* Kuelga · código compartido por todas las páginas del pitch */
 (() => {
-  const WA_USER = "xstalinsalazar";
+  const WA_NUMERO = "+51 932 944 886";
   const CATS = {
     todos:{name:"Todos", k:"var(--plum)", f:"#fff"},
     personalizados:{name:"Personalizados", k:"var(--pink)", f:"#fff"},
@@ -251,7 +251,7 @@
     render();
   }
   const ch = $("#copyHandle");
-  if (ch) ch.addEventListener("click", e => copy("@" + WA_USER, e.currentTarget, "Copiar usuario", $("#handleText")));
+  if (ch) ch.addEventListener("click", e => copy(WA_NUMERO, e.currentTarget, "Copiar número", $("#handleText")));
 
   updateCount();
 })();
